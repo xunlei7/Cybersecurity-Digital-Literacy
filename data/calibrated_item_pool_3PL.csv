@@ -1,0 +1,41 @@
+"item_id","Question","Difficulty_Level","Answer","a_discrimination","b_difficulty","c_guessing"
+"Item_1","Is it safe to share your birthday and full name on public social media?",1,"No",1.53347157204086,-0.15749895088183,0.455620669122722
+"Item_10","Is it okay to skip reading the permissions apps ask for before installing?",1,"No",1.0702039251492,-1.29135604052792,0.00163587907469344
+"Item_11","If a website uses HTTPS, your connection is encrypted.",2,"Yes",1.12781720365316,-0.379287833524668,0.000611287454647353
+"Item_12","Multi-factor authentication adds an extra layer of security.",2,"Yes",1.01955368734718,-0.419192384937774,0.000459506951932969
+"Item_13","Auto-saving passwords in your browser is always the safest way to store them.",2,"No",1.03017534291755,-0.183637787671002,0.000905620373358392
+"Item_14","Can a seemingly harmless quiz on social media collect your personal info?",2,"Yes",1.02080628728988,-0.526406236921444,0.00124474192101329
+"Item_15","Do software updates help protect against the latest security threats?",2,"Yes",0.946311584530015,-0.166854292588406,0.11721294890403
+"Item_16","If you receive a job offer email from an unknown company, should you click the link to learn more?",2,"No",1.3252487351595,0.259242403588905,0.253584510021987
+"Item_17","Do pop-up ads sometimes contain malware?",2,"Yes",1.12586902474118,-0.207688904893863,0.000310766115134051
+"Item_18","Is backing up your files regularly a good way to protect against ransomware?",2,"Yes",1.05598972010615,-0.287890740434114,0.0951602602409495
+"Item_19","Can fake online stores trick users into entering credit card details?",2,"Yes",1.24310236828605,-0.0692964849824797,0.132214679199589
+"Item_2","Using the same password for all your accounts is a good idea.",1,"No",1.1897967543746,-1.07867630452677,0.145285405951914
+"Item_20","Should you check a sender's full email address before replying or clicking links?",2,"Yes",1.0843988531308,-0.31509313735639,0.0101165471866745
+"Item_21","Is it safe to assume a public charging station won't install malware on your phone?",3,"No",1.31864435796906,0.53512386399956,0.0265920893789511
+"Item_22","Can scammers fake caller ID to make a phone call look trustworthy?",3,"Yes",1.1965782410972,0.793598561536626,0.1243440889954
+"Item_23","If a site looks real but asks for personal info right away, could it still be a scam?",3,"Yes",1.14291025477348,0.462291502666328,0.00105972564677916
+"Item_24","Can deleted files still be recovered from a hard drive if not properly wiped?",3,"Yes",1.19698556112945,0.650115728129752,0.0578042216711446
+"Item_25","Is it true that anyone can register a domain name that looks almost like a real one (e.g., amaz0n.com)?",3,"Yes",0.897831099600172,0.60505193988053,0.000621699912902519
+"Item_26","Are QR codes completely safe to scan without checking their source?",3,"No",1.08791287986039,0.700757978840458,0.0455414443717157
+"Item_27","Can clicking on a random link in a group chat install spyware on your phone?",3,"Yes",1.09739377510525,0.460766716746461,0.00303380612167322
+"Item_28","Does using a VPN guarantee complete online privacy?",3,"No",0.98315704609631,0.764255792192133,0.0649696161014743
+"Item_29","Can social engineering attacks happen even in face-to-face situations?",3,"Yes",1.72313223494376,0.933000918630704,0.149194578857976
+"Item_3","A strong password should include letters, numbers, and symbols.",1,"Yes",1.17956744223623,-0.843437975035737,0.195270761379899
+"Item_30","Can a file with a '.pdf' extension contain hidden malware?",3,"Yes",1.25542012194509,0.526199940820832,0.00189858385804723
+"Item_31","Do internet service providers still track your browsing activity when you use incognito or private browsing?",4,"Yes",1.36163331747087,1.4172913506074,0.024930179550008
+"Item_32","Is it possible for cybercriminals to use AI to mimic someone's voice in a scam call?",4,"Yes",1.4492470645326,1.28753330707601,8.03837895707356e-05
+"Item_33","Can metadata in photos reveal your location even if you don't mention it?",4,"Yes",1.2690589125387,1.24822583152406,0.00112152055613803
+"Item_34","If your personal information was exposed in a data breach, can it be sold on the dark web?",4,"Yes",1.36589077174729,1.40863207106072,0.0311068793489715
+"Item_35","Is biometric data like fingerprints and facial scans irreversible if stolen?",4,"Yes",1.58088719587384,1.33616084647249,0.00023815229909874
+"Item_36","Could outdated router firmware leave your home network vulnerable?",4,"Yes",1.25453859449434,1.33457299930758,0.01333852999593
+"Item_37","Can an attacker intercept data transmitted over an unsecured network using a man-in-the-middle attack?",4,"Yes",1.16384580987974,1.53925218454326,0.0303163865517661
+"Item_38","If a browser extension asks for access to all data on the sites you visit, is that a privacy risk?",4,"Yes",0.8649136806854,1.7271588710635,0.000212198195832838
+"Item_39","Can fake apps that look like popular ones trick users into entering sensitive data?",4,"Yes",0.85869357696146,1.60207528396448,0.000234657608249482
+"Item_4","Should you click Remind me later instead of updating your software regularly?",1,"No",1.17944099674409,-1.33932282989622,0.0016671075350697
+"Item_40","Is it true that even encrypted data can sometimes be accessed through side-channel attacks?",4,"Yes",0.845864015812529,1.76005474097963,0.000703543853692339
+"Item_5","Is it safe to connect to public Wi-Fi without a password?",1,"No",1.64694178749009,-0.577913076247221,0.313224454176709
+"Item_6","Can your phone get a virus from downloading apps from unofficial stores?",1,"Yes",1.32596024245479,-1.19637475521804,0.00274143107438725
+"Item_7","You should always log out after using a shared computer.",1,"Yes",1.12651309866077,-1.27013557538213,0.00177469925444885
+"Item_8","Phishing emails often create a sense of urgency to get you to act fast.",1,"Yes",1.65810839921653,-0.191121640722313,0.486537992826065
+"Item_9","Should you cover your webcam when you're not using it?",1,"Yes",1.51705809900768,-0.567763362038317,0.360194609194491

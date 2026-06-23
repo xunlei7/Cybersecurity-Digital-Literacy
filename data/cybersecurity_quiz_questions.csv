@@ -1,0 +1,41 @@
+Question,Difficulty_Level,Answer
+Is it safe to share your birthday and full name on public social media?,1,No
+Using the same password for all your accounts is a good idea.,1,No
+"A strong password should include letters, numbers, and symbols.",1,Yes
+Should you click "Remind me later" instead of updating your software regularly?,1,No
+Is it safe to connect to public Wi-Fi without a password?,1,No
+Can your phone get a virus from downloading apps from unofficial stores?,1,Yes
+You should always log out after using a shared computer.,1,Yes
+Phishing emails often create a sense of urgency to get you to act fast.,1,Yes
+Should you cover your webcam when you're not using it?,1,Yes
+Is it okay to skip reading the permissions apps ask for before installing?,1,No
+"If a website uses HTTPS, your connection is encrypted.",2,Yes
+Multi-factor authentication adds an extra layer of security.,2,Yes
+Auto-saving passwords in your browser is always the safest way to store them.,2,No
+Can a seemingly harmless quiz on social media collect your personal info?,2,Yes
+Do software updates help protect against the latest security threats?,2,Yes
+"If you receive a job offer email from an unknown company, should you click the link to learn more?",2,No
+Do pop-up ads sometimes contain malware?,2,Yes
+Is backing up your files regularly a good way to protect against ransomware?,2,Yes
+Can fake online stores trick users into entering credit card details?,2,Yes
+Should you check a sender's full email address before replying or clicking links?,2,Yes
+Is it safe to assume a public charging station won't install malware on your phone?,3,No
+Can scammers fake caller ID to make a phone call look trustworthy?,3,Yes
+"If a site looks real but asks for personal info right away, could it still be a scam?",3,Yes
+Can deleted files still be recovered from a hard drive if not properly wiped?,3,Yes
+"Is it true that anyone can register a domain name that looks almost like a real one (e.g., amaz0n.com)?",3,Yes
+Are QR codes completely safe to scan without checking their source?,3,No
+Can clicking on a random link in a group chat install spyware on your phone?,3,Yes
+Does using a VPN guarantee complete online privacy?,3,No
+Can social engineering attacks happen even in face-to-face situations?,3,Yes
+Can a file with a '.pdf' extension contain hidden malware?,3,Yes
+Do internet service providers still track your browsing activity when you use incognito or private browsing?,4,Yes
+Is it possible for cybercriminals to use AI to mimic someone's voice in a scam call?,4,Yes
+Can metadata in photos reveal your location even if you don't mention it?,4,Yes
+"If your personal information was exposed in a data breach, can it be sold on the dark web?",4,Yes
+Is biometric data like fingerprints and facial scans irreversible if stolen?,4,Yes
+Could outdated router firmware leave your home network vulnerable?,4,Yes
+Can an attacker intercept data transmitted over an unsecured network using a man-in-the-middle attack?,4,Yes
+"If a browser extension asks for access to all data on the sites you visit, is that a privacy risk?",4,Yes
+Can fake apps that look like popular ones trick users into entering sensitive data?,4,Yes
+Is it true that even encrypted data can sometimes be accessed through side-channel attacks?,4,Yes
